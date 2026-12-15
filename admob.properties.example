@@ -1,0 +1,5 @@
+# Copy this file to admob.properties (which is gitignored) before building your production release .aab.
+# Debug builds always use Google's official Test AdMob IDs automatically.
+
+ADMOB_APP_ID=ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY
+ADMOB_BANNER_UNIT_ID=ca-app-pub-XXXXXXXXXXXXXXXX/ZZZZZZZZZZ

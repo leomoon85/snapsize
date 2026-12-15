@@ -4,16 +4,19 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Outer crop brackets -->
+    <!-- Four crisp white crop corner brackets -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M31,38V31H38V27H27V38H31ZM70,31H77V38H81V27H70V31ZM77,70V77H70V81H81V70H77ZM38,77H31V70H27V81H38V77Z" />
-    <!-- Inner portrait silhouette card -->
+        android:pathData="M29,40V29H40V25H25V40H29ZM68,29H79V40H83V25H68V29ZM79,68V79H68V83H83V68H79ZM40,79H29V68H25V83H40V79Z" />
+    <!-- Minimal white portrait silhouette -->
     <path
-        android:fillColor="#E3F2FD"
-        android:pathData="M38,36h32c1.1,0 2,0.9 2,2v32c0,1.1 -0.9,2 -2,2H38c-1.1,0 -2,-0.9 -2,-2V38c0,-1.1 0.9,-2 2,-2z" />
-    <!-- Head & shoulders portrait icon -->
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,37a9,9 0,1 1,0 18a9,9 0,1 1,0 -18zM38,70c0,-7.5 7.2,-12 16,-12s16,4.5 16,12v3H38v-3z" />
+    <!-- Teal diagonal resize precision badge -->
     <path
-        android:fillColor="#0F52BA"
-        android:pathData="M54,43a6,6 0,1 1,0 12a6,6 0,1 1,0 -12zM43,66c0,-5.5 4.9,-9 11,-9s11,3.5 11,9v2H43v-2z" />
+        android:fillColor="#00A896"
+        android:pathData="M75,65a11,11 0,1 1,0 22a11,11 0,1 1,0 -22z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,71h5v2h-2.6l5.2,5.2V75.6h2V81h-5.4v-2h2.6l-5.2,-5.2V76.4h-2V71z" />
 </vector>

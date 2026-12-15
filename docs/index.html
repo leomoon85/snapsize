@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapSize – Photo &amp; Signature Resizer | PeerLoom Labs</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <style>
+    :root {
+      --primary: #0F52BA;
+      --secondary: #006A60;
+      --bg: #F8FAFE;
+      --surface: #FFFFFF;
+      --text: #161C24;
+      --muted: #4A5568;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0B3D91 0%, #0F52BA 55%, #006A60 100%);
+      color: #FFFFFF;
+      padding: 48px 20px 56px;
+      text-align: center;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .hero-icon {
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-size: 1.12rem;
+      opacity: 0.92;
+      max-width: 620px;
+      margin: 0 auto 24px;
+    }
+    .badges {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .badge {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-white { background: #FFFFFF; color: var(--primary); }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.7); color: #FFFFFF; }
+    .banner-wrap {
+      margin: -28px auto 36px;
+      max-width: 820px;
+      padding: 0 20px;
+    }
+    .banner-img {
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 14px 36px rgba(15, 82, 186, 0.16);
+      display: block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin: 28px 0 44px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      color: var(--primary);
+      font-size: 1.08rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 20px 44px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+    .disclaimer {
+      max-width: 720px;
+      margin: 14px auto 0;
+      font-size: 0.82rem;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img src="assets/app-icon.png" alt="SnapSize App Icon" class="hero-icon" />
+      <h1>SnapSize</h1>
+      <p class="subtitle">Resize, crop, whiten, and compress photos and signatures to exact pixel dimensions and KB file-size limits — 100% offline on Android.</p>
+      <div class="badges">
+        <span class="badge">Exact Pixel Dimensions</span>
+        <span class="badge">Verified KB Compression</span>
+        <span class="badge">Signature Whitening</span>
+        <span class="badge">100% Offline Processing</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-white" href="https://play.google.com/store/apps/details?id=com.peerloomlabs.snapsize.app">Get on Google Play</a>
+        <a class="btn btn-outline" href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="banner-wrap">
+    <img src="assets/feature-graphic.png" alt="SnapSize Feature Overview" class="banner-img" />
+  </div>
+
+  <main class="container">
+    <div class="grid">
+      <div class="card">
+        <h3>Exact Pixel Dimensions</h3>
+        <p>Crop visually with touch corner handles and aspect-ratio lock, then output exact pixel dimensions such as 200×230 px, 413×531 px, or 140×60 px.</p>
+      </div>
+      <div class="card">
+        <h3>Verified KB File Size</h3>
+        <p>Iterative binary-search JPEG compression finds the highest possible clarity within your target KB range (for example 20–50 KB or 10–20 KB) and validates the real output bytes before you save.</p>
+      </div>
+      <div class="card">
+        <h3>Clean White Signature Mode</h3>
+        <p>Brighten dull phone-camera paper shadows to crisp white while preserving dark pen ink strokes for online application uploads.</p>
+      </div>
+      <div class="card">
+        <h3>Private &amp; Account-Free</h3>
+        <p>No sign-in, no image uploads, and no broad gallery permissions. Built with Android's secure Photo Picker and local on-device processing.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <strong>PeerLoom Labs</strong> &middot;
+      <a href="privacy-policy.html">Privacy Policy</a> &middot;
+      <a href="mailto:peerloomlabs@gmail.com">peerloomlabs@gmail.com</a>
+    </div>
+    <p class="disclaimer">
+      Always verify the current photo and signature requirements in your official application notification before submitting your files.
+      SnapSize is an independent image utility and is not affiliated with any government department or examination authority.
+    </p>
+  </footer>
+</body>
+</html>
