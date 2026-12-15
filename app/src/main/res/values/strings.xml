@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SnapSize</string>
+    <string name="app_tagline">Photo &amp; Signature Resizer</string>
+    <string name="privacy_promise">Your photos are processed 100% offline on your device.</string>
+    <string name="disclaimer_notice">Always verify the current photo and signature requirements in your official application notification before submitting. SnapSize is an independent image utility and is not affiliated with any government department or examination authority.</string>
+</resources>
